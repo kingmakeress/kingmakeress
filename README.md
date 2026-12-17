@@ -18,3 +18,5 @@ Here are some ideas to get you started:
 Hello! Welcome to my GitHub page. Currently I am:
 -  Writing more retro gaming articles 🎮.
 -  Learning more about digital twinning ♊.
+
+**But what is important right now is gravity** 🌈🌈
